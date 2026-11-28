@@ -46,12 +46,12 @@ function FaqJsonLd() {
 }
 
 export const metadata: Metadata = {
-  title: { absolute: "Free Podcast Title Generator (No Login)" },
+  title: { absolute: "Episode Title Generator — Free Podcast Title Ideas (No Login)" },
   description:
     "Free podcast title generator: enter a topic, get SEO episode title ideas and a clarity check. Then draft your article with the growth pack.",
   alternates: { canonical },
   openGraph: {
-    title: "Free Podcast Title Generator (No Login)",
+    title: "Episode Title Generator — Free Podcast Title Ideas (No Login)",
     description:
       "Episode title ideas with searchable angles and a quick wording check — free, no credit card.",
     url: canonical,
@@ -64,7 +64,7 @@ export default function FreePodcastTitleGeneratorPage() {
       <FaqJsonLd />
       <div className="mx-auto max-w-4xl px-4 pb-4 pt-8 text-center sm:px-6 sm:pt-10">
         <h1 className="text-balance text-3xl font-bold tracking-tight sm:text-4xl">
-          Free podcast title generator
+          Episode Title Generator for Podcast Episodes
         </h1>
         <p className="mx-auto mt-4 max-w-2xl text-[15px] leading-relaxed text-muted-foreground">
           Sharpen your episode headline before you record. For the SEO article, FAQ blocks, and social scripts, use{" "}
